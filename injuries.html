@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anatomy of Kendo Injuries &amp; Prevention</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+            <a href="index.html" class="nav-brand">Kendo Anatomy Guide</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">What is Kendo?</a>
+        <a href="injuries.html" class="nav-link active">Injury &amp; Prevention Guide</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Anatomy of Kendo Injuries &amp; Prevention</h1>
+    <p class="subtitle">
+      An interactive field guide connecting musculoskeletal anatomy to common kendo soreness,
+      impact zones, and practical prevention habits.
+    </p>
+  </header>
+
+  <main class="container">
+    <!-- Filter / Region Buttons -->
+    <section class="controls" aria-label="Select an injury region">
+      <button class="tab-btn active" data-injury="achilles">Achilles &amp; Calf</button>
+      <button class="tab-btn" data-injury="palm">Palm Callus</button>
+      <button class="tab-btn" data-injury="heel">Right Heel (Fumikomi)</button>
+      <button class="tab-btn" data-injury="forearm">Forearm &amp; Wrist</button>
+      <button class="tab-btn" data-injury="shoulder">Shoulder &amp; Elbow</button>
+    </section>
+
+    <!-- Dynamic Injury Card -->
+    <section id="injury-card" class="card" aria-live="polite">
+      <!-- Content is injected by app.js -->
+    </section>
+
+    <!-- Rubric / Project Purpose Note -->
+    <section class="purpose-box">
+      <h2>Purpose &amp; Anatomical Connection</h2>
+      <p>
+        This guide translates gross anatomy into actionable cues for kendo practitioners.
+        Understanding which structures absorb impact or generate force helps explain
+        <strong>why</strong> specific warm-ups, grips, and stance adjustments reduce injury risk.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>General Human Anatomy Project &bull; Fall 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
